@@ -2,7 +2,7 @@
 <glyph name="dblgravecomb-stack" format="2">
 	<outline>
 		<contour>
-			<point x="-519" y="1492" type="qcurve" smooth="yes"/>
+			<point x="-519" y="1492" type="qcurve"/>
 			<point x="-519" y="1532"/>
 			<point x="-462" y="1577"/>
 			<point x="-426" y="1577" type="qcurve" smooth="yes"/>
@@ -16,7 +16,7 @@
 			<point x="-519" y="1454"/>
 		</contour>
 		<contour>
-			<point x="-122" y="1492" type="qcurve" smooth="yes"/>
+			<point x="-122" y="1492" type="qcurve"/>
 			<point x="-122" y="1532"/>
 			<point x="-65" y="1577"/>
 			<point x="-29" y="1577" type="qcurve" smooth="yes"/>
@@ -30,7 +30,7 @@
 			<point x="-122" y="1454"/>
 		</contour>
 	</outline>
-	<anchor name="_topright" x="0" y="1000"/>
-	<anchor name="_top" x="0" y="1000"/>
-	<anchor name="top" x="0" y="1585"/>
+	<anchor name="_top" x="0" y="1053"/>
+	<anchor name="top" x="0" y="1561"/>
+	<anchor name="_topright" x="0" y="1052"/>
 </glyph>
