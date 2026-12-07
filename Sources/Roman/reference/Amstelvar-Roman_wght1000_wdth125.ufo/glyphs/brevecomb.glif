@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="brevecomb" format="2">
 	<unicode hex="0306"/>
-	<advance width="584"/>
 	<outline>
 		<contour>
 			<point x="356.0225316196" y="1585.0004441282" type="qcurve"/>
@@ -20,6 +19,6 @@
 			<point x="309.0226056409" y="1521.3127960854"/>
 		</contour>
 	</outline>
-	<anchor name="_top" x="291.5714285714" y="1000"/>
-	<anchor name="top" x="291.5714285714" y="1464"/>
+	<anchor name="_top" x="0" y="1000"/>
+	<anchor name="top" x="0" y="1464"/>
 </glyph>

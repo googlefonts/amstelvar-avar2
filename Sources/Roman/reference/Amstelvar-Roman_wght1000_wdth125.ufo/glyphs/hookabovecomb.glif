@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="hookabovecomb" format="2">
 	<unicode hex="0309"/>
-	<advance width="584"/>
 	<outline>
 		<contour>
 			<point x="-167.9777644659" y="1150" type="line"/>
@@ -35,6 +34,6 @@
 			<point x="-12.9747789377" y="1150" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_top" x="291.5714285714" y="1000"/>
-	<anchor name="top" x="291.5714285714" y="1597"/>
+	<anchor name="_top" x="0" y="1000"/>
+	<anchor name="top" x="0" y="1597"/>
 </glyph>
