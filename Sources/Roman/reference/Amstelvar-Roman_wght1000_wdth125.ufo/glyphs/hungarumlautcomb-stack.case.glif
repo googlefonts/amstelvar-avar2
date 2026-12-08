@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="hungarumlautcomb-stack.case" format="2">
 	<outline>
-		<component base="hungarumlautcomb.case"/>
+		<contour>
+			<point x="364" y="1969" type="qcurve" smooth="yes"/>
+			<point x="364" y="1896"/>
+			<point x="257" y="1771"/>
+			<point x="165" y="1738" type="qcurve" smooth="yes"/>
+			<point x="-213" y="1605" type="line"/>
+			<point x="-276" y="1676" type="line"/>
+			<point x="-93" y="1948" type="line" smooth="yes"/>
+			<point x="-34" y="2036"/>
+			<point x="79" y="2143"/>
+			<point x="169" y="2143" type="qcurve" smooth="yes"/>
+			<point x="262" y="2143"/>
+			<point x="364" y="2038"/>
+		</contour>
+		<contour>
+			<point x="904" y="1969" type="qcurve" smooth="yes"/>
+			<point x="904" y="1896"/>
+			<point x="797" y="1771"/>
+			<point x="705" y="1738" type="qcurve" smooth="yes"/>
+			<point x="327" y="1605" type="line"/>
+			<point x="264" y="1676" type="line"/>
+			<point x="447" y="1948" type="line" smooth="yes"/>
+			<point x="506" y="2036"/>
+			<point x="619" y="2143"/>
+			<point x="709" y="2143" type="qcurve" smooth="yes"/>
+			<point x="802" y="2143"/>
+			<point x="904" y="2038"/>
+		</contour>
 	</outline>
+	<anchor name="_top" x="0" y="1500"/>
+	<anchor name="top" x="0" y="1994"/>
 </glyph>
