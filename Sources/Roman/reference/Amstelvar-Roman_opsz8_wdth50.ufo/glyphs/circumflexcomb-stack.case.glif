@@ -2,21 +2,21 @@
 <glyph name="circumflexcomb-stack.case" format="2">
 	<outline>
 		<contour>
-			<point x="0" y="2032" type="qcurve" smooth="yes"/>
-			<point x="38" y="2032"/>
-			<point x="119" y="1986"/>
-			<point x="169" y="1941" type="qcurve" smooth="yes"/>
-			<point x="370" y="1759" type="line"/>
-			<point x="276" y="1666" type="line"/>
-			<point x="0" y="1830" type="line"/>
-			<point x="-276" y="1666" type="line"/>
-			<point x="-370" y="1759" type="line"/>
-			<point x="-169" y="1941" type="line" smooth="yes"/>
-			<point x="-118" y="1987"/>
-			<point x="-39" y="2032"/>
+			<point x="0" y="2046" type="qcurve" smooth="yes"/>
+			<point x="36" y="2046"/>
+			<point x="119" y="2009"/>
+			<point x="161" y="1960" type="qcurve" smooth="yes"/>
+			<point x="339" y="1752" type="line"/>
+			<point x="220" y="1665" type="line"/>
+			<point x="0" y="1863" type="line"/>
+			<point x="-228" y="1665" type="line"/>
+			<point x="-338" y="1752" type="line"/>
+			<point x="-161" y="1960" type="line" smooth="yes"/>
+			<point x="-119" y="2009"/>
+			<point x="-37" y="2046"/>
 		</contour>
 	</outline>
+	<anchor name="topright" x="312" y="1833"/>
 	<anchor name="_top" x="0" y="1500"/>
-	<anchor name="top" x="0" y="2063"/>
-	<anchor name="topright" x="312" y="1863"/>
+	<anchor name="top" x="0" y="1916"/>
 </glyph>

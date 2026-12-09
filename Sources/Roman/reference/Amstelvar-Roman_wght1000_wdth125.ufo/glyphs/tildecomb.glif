@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="tildecomb" format="2">
 	<unicode hex="0303"/>
-	<advance width="584"/>
 	<outline>
 		<contour>
 			<point x="-518.9746041434" y="1286.0013570582" type="line"/>
@@ -32,6 +31,6 @@
 			<point x="-446.9730990424" y="1208.9996052194" type="qcurve"/>
 		</contour>
 	</outline>
-	<anchor name="_top" x="294.1714285714" y="1000"/>
-	<anchor name="top" x="294.1714285714" y="1402"/>
+	<anchor name="_top" x="0" y="1000"/>
+	<anchor name="top" x="0" y="1402"/>
 </glyph>
