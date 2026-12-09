@@ -2,20 +2,6 @@
 <glyph name="yi-dieresiscomb" format="2">
 	<outline>
 		<contour>
-			<point x="59" y="1340" type="qcurve" smooth="yes"/>
-			<point x="59" y="1398"/>
-			<point x="117" y="1461"/>
-			<point x="174" y="1461" type="qcurve" smooth="yes"/>
-			<point x="227" y="1461"/>
-			<point x="290" y="1394"/>
-			<point x="290" y="1340" type="qcurve" smooth="yes"/>
-			<point x="290" y="1282"/>
-			<point x="232" y="1220"/>
-			<point x="174" y="1220" type="qcurve" smooth="yes"/>
-			<point x="122" y="1220"/>
-			<point x="59" y="1285"/>
-		</contour>
-		<contour>
 			<point x="-290" y="1340" type="qcurve" smooth="yes"/>
 			<point x="-290" y="1398"/>
 			<point x="-231" y="1461"/>
@@ -29,8 +15,20 @@
 			<point x="-226" y="1220"/>
 			<point x="-290" y="1285"/>
 		</contour>
+		<contour>
+			<point x="59" y="1340" type="qcurve" smooth="yes"/>
+			<point x="59" y="1398"/>
+			<point x="117" y="1461"/>
+			<point x="174" y="1461" type="qcurve" smooth="yes"/>
+			<point x="227" y="1461"/>
+			<point x="290" y="1394"/>
+			<point x="290" y="1340" type="qcurve" smooth="yes"/>
+			<point x="290" y="1282"/>
+			<point x="232" y="1220"/>
+			<point x="174" y="1220" type="qcurve" smooth="yes"/>
+			<point x="122" y="1220"/>
+			<point x="59" y="1285"/>
+		</contour>
 	</outline>
-	<anchor name="_GRKtop" x="0" y="1050"/>
 	<anchor name="_top" x="0" y="1050"/>
-	<anchor name="top" x="0" y="1461"/>
 </glyph>
